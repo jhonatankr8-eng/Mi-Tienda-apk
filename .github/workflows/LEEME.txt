@@ -1,0 +1,17 @@
+MI TIENDA - APK DE PRUEBA
+
+Este paquete ya incluye la app y la configuración de Android.
+
+PASOS:
+1. En GitHub crea un repositorio NUEVO llamado mi-tienda-apk.
+2. Elige Public. No marques Add a README, .gitignore ni licencia.
+3. En el repositorio vacío pulsa Add file > Upload files.
+4. Extrae este ZIP en tu teléfono y sube TODO lo que contiene.
+   Debes subir también la carpeta oculta .github con workflows/build-apk.yml.
+   No subas la carpeta mi_tienda_apk_limpio como carpeta contenedora: sube su contenido.
+5. Pulsa Commit changes.
+6. Abre Actions. Espera a que termine "Crear APK Android".
+7. En la ejecución completada descarga el artefacto Mi-Tienda-APK.
+8. Extrae el ZIP del artefacto e instala app-debug.apk.
+
+La app de prueba guarda los productos localmente en el teléfono. No tiene todavía sincronización entre usuarios, inicio de sesión real ni reconocimiento por IA. Es un APK debug para pruebas, no para Play Store.

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6d3fc0">
+<title>Mi Tienda</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand">✿ Mi Tienda</div><div class="sub">Inventario y consulta de precios</div></header>
+<main>
+<section class="panel">
+<h2>Buscar producto</h2>
+<input id="search" placeholder="Nombre, marca o código de barras">
+<div id="count" class="muted">0 productos</div>
+</section>
+<section class="panel" id="formPanel">
+<h2>Registrar producto</h2>
+<form id="productForm">
+<label>Nombre del producto<input id="name" required placeholder="Ej. Labial mate"></label>
+<label>Marca<input id="brand" placeholder="Ej. Maybelline"></label>
+<label>Categoría<select id="category">
+<option>Maquillaje</option><option>Cuidado facial</option><option>Cuidado capilar</option><option>Perfumería</option><option>Cuidado corporal</option><option>Uñas y accesorios</option><option>Otros</option>
+</select></label>
+<label>Precio<input id="price" type="number" min="0" step="0.01" required placeholder="0.00"></label>
+<label>Código de barras<input id="barcode" placeholder="Escanea o escribe el código"></label>
+<label>Foto del producto<input id="photo" type="file" accept="image/*" capture="environment"></label>
+<button type="submit">Guardar producto</button>
+</form>
+</section>
+<section class="panel">
+<div class="listHead"><h2>Inventario</h2><select id="filter"><option value="">Todas las categorías</option><option>Maquillaje</option><option>Cuidado facial</option><option>Cuidado capilar</option><option>Perfumería</option><option>Cuidado corporal</option><option>Uñas y accesorios</option><option>Otros</option></select></div>
+<div id="products" class="products"><p class="muted">Todavía no hay productos registrados.</p></div>
+</section>
+</main>
+<footer>Versión de prueba · Los datos se guardan en este teléfono</footer>
+<script src="app.js"></script>
+</body></html>
